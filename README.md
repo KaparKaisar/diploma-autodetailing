@@ -55,7 +55,9 @@
 ## 6-жұмыс: интерфейс, тестілеу және қауіпсіздік
 
 ### 7. Интерфейс
-Figma: FIGMA_SILTEME
+Figma: https://www.figma.com/design/MzwB7R2PudPmZTaDn9fse3/Autodetailing?m=auto&agent-thread=6a9395fe-1337-4056-9f26-9b43a2b1198e
+
+![Дизайн-жүйе](diagrams/ui/00-design-system.png)
 
 ![Экран 1](diagrams/ui/01-login.png)
 ![Экран 2](diagrams/ui/02-services.png)
