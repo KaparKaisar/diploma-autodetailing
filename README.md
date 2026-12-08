@@ -51,3 +51,37 @@
 ### 6. Архитектура (C4)
 ![Context](diagrams/05-c4-context.png)
 ![Container](diagrams/05-c4-container.png)
+
+## 6-жұмыс: интерфейс, тестілеу және қауіпсіздік
+
+### 7. Интерфейс
+Figma: FIGMA_SILTEME
+
+![Экран 1](diagrams/ui/01-login.png)
+![Экран 2](diagrams/ui/02-services.png)
+![Экран 3](diagrams/ui/03-car.png)
+![Экран 4](diagrams/ui/04-address-time.png)
+![Экран 5](diagrams/ui/05-master.png)
+![Экран 6](diagrams/ui/06-summary.png)
+![Экран 7](diagrams/ui/07-payment.png)
+![Экран 8](diagrams/ui/08-success.png)
+![Экран 9](diagrams/ui/09-my-orders.png)
+
+### 8. Сапа
+Тест-кейстер: [tests.md](docs/tests.md)
+Жобалау үлгісі (Strategy), қауіпсіздік: [quality.md](docs/quality.md)
+
+Код: [code/PriceStrategy.cs](code/PriceStrategy.cs)
+
+## Репозиторий құрылымы
+
+```
+diploma-autodetailing/
+├── README.md
+├── prototype.txt
+├── diagrams/   (01-usecase … 05-c4-container, ui/)
+├── db/         (schema.sql, queries.sql)
+├── code/       (PriceStrategy.cs)
+├── docs/       (tests.md, quality.md)
+└── src/
+```
